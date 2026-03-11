@@ -1,0 +1,101 @@
+{
+  "name": "project-scaffold",
+  "version": "1.0.0",
+  "description": "稳健的项目脚手架技能",
+  "author": "OpenClaw Assistant",
+  "license": "MIT",
+  
+  "defaults": {
+    "projectDir": "~/projects",
+    "backupEnabled": true,
+    "autoGitInit": true,
+    "createReadme": true,
+    "createGitignore": true,
+    "createLicense": false,
+    "licenseType": "MIT"
+  },
+  
+  "templates": {
+    "xiaohongshu": {
+      "name": "小红书自动化营销系统",
+      "description": "自动化管理小红书账号，定时发布内容，插入商品链接创造收益",
+      "category": "automation",
+      "tags": ["小红书", "自动化", "营销", "电商", "Node.js"],
+      "features": [
+        "AI内容生成",
+        "智能定时发布",
+        "商品链接管理",
+        "收益数据追踪",
+        "多账号支持",
+        "安全防护机制"
+      ]
+    },
+    "node-api": {
+      "name": "Node.js REST API",
+      "description": "现代化的Node.js REST API模板",
+      "category": "backend",
+      "tags": ["Node.js", "Express", "API", "REST", "TypeScript"],
+      "features": [
+        "Express框架",
+        "JWT认证",
+        "数据库集成",
+        "API文档",
+        "单元测试",
+        "Docker支持"
+      ]
+    },
+    "web-app": {
+      "name": "React/Vue Web应用",
+      "description": "现代化的前端Web应用模板",
+      "category": "frontend",
+      "tags": ["React", "Vue", "前端", "Webpack", "TypeScript"],
+      "features": [
+        "组件化架构",
+        "状态管理",
+        "路由系统",
+        "UI组件库",
+        "构建优化",
+        "响应式设计"
+      ]
+    }
+  },
+  
+  "github": {
+    "enabled": true,
+    "autoPush": false,
+    "defaultBranch": "main",
+    "licenseTemplate": "mit",
+    "gitignoreTemplate": "Node"
+  },
+  
+  "validation": {
+    "minProjectNameLength": 3,
+    "maxProjectNameLength": 50,
+    "allowedCharacters": "a-zA-Z0-9-_",
+    "reservedNames": ["node_modules", "package.json", "README.md"]
+  },
+  
+  "logging": {
+    "enabled": true,
+    "level": "info",
+    "file": "create.log",
+    "maxSize": "10MB",
+    "retentionDays": 30
+  },
+  
+  "backup": {
+    "enabled": true,
+    "location": "./backups",
+    "retentionDays": 7,
+    "compress": true,
+    "encrypt": false
+  },
+  
+  "security": {
+    "sanitizeInputs": true,
+    "validatePaths": true,
+    "preventOverwrite": true,
+    "maxFileSize": "10MB",
+    "allowedExtensions": [".js", ".json", ".md", ".txt", ".html", ".css"]
+  }
+}
